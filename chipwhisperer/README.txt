@@ -5,13 +5,15 @@ Supports Ubuntu 22.04 and 24.04 in WSL 2 on an x86-64 Windows PC. Nothing is
 downloaded during the install.
 
 Contents
-  usbipd-win_5.3.0_x64.msi                 Windows: passes USB devices to WSL
-  chipwhisperer-7.0.0-linux-offline.tar    WSL: everything else
+  chipwhisperer-7.0.0-linux-offline.tar    everything for the WSL side
     chipwhisperer/      ChipWhisperer 7.0.0 source with the Jupyter tutorials
     cwgcc.tar.xz        NewAE's ARM compiler (the one their installer downloads)
     ubuntu-22.04/       apt packages and Python wheels for 22.04
     ubuntu-24.04/       apt packages and Python wheels for 24.04
     install.sh          the installer
+
+You also need usbipd-win, which passes USB devices from Windows to WSL. It is
+not included here; download it on a computer with internet access (step 1).
 
 On 22.04, ChipWhisperer runs on Python 3.11 (Ubuntu's python3.11 package),
 because ChipWhisperer 7 needs Python 3.11 or newer and 22.04's default is 3.10.
@@ -19,7 +21,12 @@ because ChipWhisperer 7 needs Python 3.11 or newer and 22.04's default is 3.10.
 
 1. Windows: install usbipd-win
 ------------------------------
-Double-click usbipd-win_5.3.0_x64.msi and accept the prompts.
+On a computer with internet access, download usbipd-win_5.3.0_x64.msi from
+
+  https://github.com/dorssel/usbipd-win/releases/tag/v5.3.0
+
+(under "Assets"), and copy it to the offline PC along with this folder. On the
+offline PC, double-click the .msi and accept the prompts.
 
 
 2. WSL: install ChipWhisperer
