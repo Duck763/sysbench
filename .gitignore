@@ -6,6 +6,7 @@
 !/glmark2/
 !/chipwhisperer/
 !/thermobench/
+!/lm-sensors/
 /*/*
 !/*/*.tar.gz
 !/*/*.tar
