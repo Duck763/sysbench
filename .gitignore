@@ -7,6 +7,7 @@
 !/chipwhisperer/
 !/thermobench/
 !/lm-sensors/
+!/gnuradio/
 /*/*
 !/*/*.tar.gz
 !/*/*.tar
