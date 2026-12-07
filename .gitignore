@@ -1,0 +1,15 @@
+# Only each project's tarball, checksum and README are kept in the repository
+/*
+!/.gitignore
+!/.gitattributes
+!/sysbench/
+!/glmark2/
+!/chipwhisperer/
+/sysbench/*
+/glmark2/*
+/chipwhisperer/*
+!/sysbench/*.tar.gz
+!/glmark2/*.tar.gz
+!/chipwhisperer/*.tar
+!/*/*.sha256
+!/*/README.txt
